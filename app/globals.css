@@ -1,0 +1,41 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --primary-black: #000000;
+  --secondary-black: #1a1a1a;
+  --gray-dark: #2a2a2a;
+  --gray-medium: #404040;
+  --gray-light: #666666;
+  --accent-cyan: #4DD0E1;
+  --accent-blue: #42A5F5;
+  --bg-light: #f8f8f8;
+  --bg-gradient-start: #0a0a0a;
+  --bg-gradient-end: #1a1a1a;
+  --text-dark: #000000;
+  --text-light: #ffffff;
+}
+
+body {
+  background-color: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.font-display {
+  font-family: var(--font-playfair);
+}
+
+.font-sans {
+  font-family: var(--font-inter);
+}
+
+.font-rubik-mono {
+  font-family: var(--font-rubik-mono);
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
