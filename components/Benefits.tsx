@@ -11,7 +11,7 @@ export default function Benefits() {
     },
     {
       title: "Quick Setup",
-      description: "Get started in less than one week. We handle menu onboarding, customization, and staff training. No technical expertise needed.",
+      description: "Get started in less than few hours. We handle menu onboarding, customization, and staff training. No technical expertise needed.",
       icon: (
         <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M13 10V3L4 14h7v7l9-11h-7z" />
@@ -19,8 +19,8 @@ export default function Benefits() {
       ),
     },
     {
-      title: "Always Updated",
-      description: "Cloud-based system means you always get the latest features. No costly upgrades or maintenance contracts.",
+      title: "Hardwareless Setup",
+      description: "No machines. No terminals. No setup delays.-Run your entire order flow and sales tracking from any phone or tablet — fully hardware-free.",
       icon: (
         <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15" />
@@ -28,8 +28,8 @@ export default function Benefits() {
       ),
     },
     {
-      title: "Dedicated Support",
-      description: "Fast response times and hands-on assistance. We're invested in your success from day one.",
+      title: "Core Focus",
+      description: "Our core focus is order flow & kitchen efficincy, and is designed to control the chaos during rush hours.",
       icon: (
         <svg className="w-12 h-12" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z" />
