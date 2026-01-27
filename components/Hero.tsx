@@ -8,7 +8,7 @@ export default function Hero() {
         <div className="grid md:grid-cols-2 gap-12 items-center">
           <div>
             <h1 className="text-4xl sm:text-5xl lg:text-6xl font-display font-bold text-white mb-6 leading-tight">
-              "Run your restaurant without POS hardware"<Image src="/logo1.png" alt="Revo Logo" width={20} height={20} className="inline align-baseline ml-0.5 translate-y-2" />
+              Run your restaurant without POS hardware.
             </h1>
             <p className="text-xl text-gray-300 mb-8">
               Orders. kitchen flow. Real-time order updates. And sales analytics — all in one web app.
